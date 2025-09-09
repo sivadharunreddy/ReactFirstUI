@@ -12,6 +12,7 @@
   background-color: pink;
   color: white;
   padding-top: 20px;
+  width: 106%;
 
 }
 .center ul li{
@@ -48,8 +49,9 @@
 }
 
 .bannerbox img{
-  width: 100%;
-  height: 40vh;
+  width: 106%;
+ height: 40vh;
+
   
 }
 .bannerbox{
